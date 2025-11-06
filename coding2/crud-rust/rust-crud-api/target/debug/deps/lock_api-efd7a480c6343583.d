@@ -1,0 +1,8 @@
+/Users/pranesh/coding2/crud-rust/rust-crud-api/target/debug/deps/liblock_api-efd7a480c6343583.rmeta: /Users/pranesh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lock_api-0.4.14/src/lib.rs /Users/pranesh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lock_api-0.4.14/src/mutex.rs /Users/pranesh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lock_api-0.4.14/src/remutex.rs /Users/pranesh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lock_api-0.4.14/src/rwlock.rs
+
+/Users/pranesh/coding2/crud-rust/rust-crud-api/target/debug/deps/lock_api-efd7a480c6343583.d: /Users/pranesh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lock_api-0.4.14/src/lib.rs /Users/pranesh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lock_api-0.4.14/src/mutex.rs /Users/pranesh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lock_api-0.4.14/src/remutex.rs /Users/pranesh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lock_api-0.4.14/src/rwlock.rs
+
+/Users/pranesh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lock_api-0.4.14/src/lib.rs:
+/Users/pranesh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lock_api-0.4.14/src/mutex.rs:
+/Users/pranesh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lock_api-0.4.14/src/remutex.rs:
+/Users/pranesh/.cargo/registry/src/index.crates.io-6f17d22bba15001f/lock_api-0.4.14/src/rwlock.rs:
